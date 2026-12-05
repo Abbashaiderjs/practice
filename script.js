@@ -94,3 +94,125 @@ function submited() {
 // let objectFunction = {
     
 // }
+
+What is this?
+
+this refers to the current object when the method is called as student.greet().
+4. Array inside an Object
+Now let's learn something interesting.
+
+You can store an array inside an object.
+let student = {
+    name: "Ali",
+    email: "ali@gmail.com",
+
+    subjects: ["HTML", "CSS", "JavaScript", "React"]
+};
+
+console.log(student.subjects);
+
+
+Output:
+["HTML", "CSS", "JavaScript", "React"]
+
+
+How to print individual array values?
+console.log(student.subjects[0]);
+console.log(student.subjects[1]);
+console.log(student.subjects[2]);
+console.log(student.subjects[3]);
+
+
+Output:
+HTML
+CSS
+JavaScript
+React
+
+
+Remember:
+- student is an object.
+- subjects is an array inside the object.
+- [0], [1], etc. access array elements.
+5. Loop through an Array inside an Object
+Suppose you want to print all subjects without writing console.log() four times.
+
+Use a loop!
+let student = {
+    name: "Ali",
+    subjects: ["HTML", "CSS", "JavaScript", "React"]
+};
+
+for (let i = 0; i < student.subjects.length; i++) {
+    console.log(student.subjects[i]);
+}
+
+
+Output:
+HTML
+CSS
+JavaScript
+React
+
+
+6. Array of Objects
+This is another very important concept.
+
+You can create multiple objects inside an array.
+let students = [
+    {
+        name: "Ali",
+        age: 20
+    },
+    {
+        name: "Sara",
+        age: 22
+    },
+    {
+        name: "Ahmed",
+        age: 21
+    }
+];
+
+console.log(students[0].name);
+console.log(students[1].name);
+console.log(students[2].name);
+
+
+Output:
+Ali
+Sara
+Ahmed
+
+
+Notice this:
+students[0].name
+
+
+- students[0] accesses the first object.
+- .name accesses its name property.
+You can also loop through all students:
+for (let i = 0; i < students.length; i++) {
+    console.log(students[i].name);
+}
+
+
+7. Object inside an Object
+Yes! An object can also contain another object.
+let student = {
+    name: "Ali",
+    email: "ali@gmail.com",
+
+    address: {
+        city: "Quetta",
+        country: "Pakistan"
+    }
+};
+
+console.log(student.address.city);
+console.log(student.address.country);
+
+
+Output:
+Quetta
+Pakistan
